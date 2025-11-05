@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".FavoritosActivity">
+
+  <LinearLayout
+      android:id="@+id/barraSuperior"
+      android:layout_width="match_parent"
+      android:layout_height="70dp"
+      android:layout_alignParentTop="true"
+      android:background="#000000"
+      android:orientation="horizontal"
+      android:padding="8dp"
+      android:gravity="center_vertical">
+
+    <ImageView
+        android:layout_marginTop="3dp"
+        android:layout_width="63dp"
+        android:layout_height="90dp"
+        android:src="@drawable/minilogobranca" />
+
+    <TextView
+        android:layout_marginTop="3dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="193dp"
+        android:text="Meus Favoritos"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        tools:ignore="RtlHardcoded" />
+
+  </LinearLayout>
+
+  <ScrollView
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:layout_below="@id/barraSuperior"
+      android:layout_above="@id/barraInferior" >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+      <ListView
+          android:id="@+id/listaFavoritos"
+          android:layout_width="match_parent"
+          android:layout_height="753dp"
+          android:dividerHeight="8dp" />
+
+    </LinearLayout>
+
+  </ScrollView>
+
+  <LinearLayout
+      android:id="@+id/barraInferior"
+      android:layout_width="match_parent"
+      android:layout_height="70dp"
+      android:layout_alignParentBottom="true"
+      android:background="#000000"
+      android:orientation="horizontal"
+      android:gravity="center">
+
+    <ImageButton
+        android:id="@+id/btVoltar"
+        android:src="@drawable/ic_meu_cancel"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_weight="1"
+        android:background="@android:color/transparent"
+        android:layout_margin="5dp"/>
+
+    <ImageButton
+        android:id="@+id/btPerfil"
+        android:src="@drawable/ic_meu_perfil"
+        android:background="@android:color/transparent"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_weight="1"
+        android:layout_margin="5dp"/>
+
+  </LinearLayout>
+
+</RelativeLayout>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ProjetoDMVendas</string>
+    <string name="prompt_marca">Selecione a marca</string>
+    <string name="prompt_ano">Selecione o ano</string>
+</resources>

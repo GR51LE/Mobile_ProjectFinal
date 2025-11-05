@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ListagemCarrosActivity">
+
+    <LinearLayout
+        android:id="@+id/barraSuperior"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_alignParentTop="true"
+        android:background="#000000"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_marginTop="3dp"
+            android:layout_width="63dp"
+            android:layout_height="90dp"
+            android:src="@drawable/minilogobranca" />
+
+        <ImageButton
+            android:layout_marginTop="3dp"
+            android:id="@+id/btPesquisa"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginLeft="255dp"
+            android:contentDescription="todo"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_meu_search_branco"
+            app:tint="#FFFFFF" />
+
+        <ImageButton
+            android:layout_marginTop="3dp"
+            android:id="@+id/btFavoritos"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="todo"
+            android:src="@drawable/ic_favorito_cheio"
+            app:tint="#FFFFFF" />
+
+    </LinearLayout>
+
+    <ListView
+        android:id="@+id/listaCarros"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/barraSuperior"
+        android:layout_above="@id/barraInferior"
+        android:dividerHeight="8dp"
+        android:padding="8dp" />
+
+    <LinearLayout
+        android:id="@+id/barraInferior"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_alignParentBottom="true"
+        android:background="#000000"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <ImageButton
+            android:id="@+id/btAnunciar"
+            android:src="@drawable/ic_meu_anunciar"
+            android:background="@android:color/transparent"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:layout_margin="5dp"/>
+
+        <ImageButton
+            android:id="@+id/btPerfil"
+            android:src="@drawable/ic_meu_perfil"
+            android:background="@android:color/transparent"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:layout_margin="5dp"/>
+
+    </LinearLayout>
+
+</RelativeLayout>
